@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 6: Clean Water & Sanitation - Solutions Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">💧 SDG 6: Clean Water</div>
+            <ul class="nav-links">
+                <li><a href="#problem">Problem</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#simulator">Simulator</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Clean Water & Sanitation for All</h1>
+            <p>Explore the global water crisis and discover solutions</p>
+            <button class="cta-button" onclick="scrollToSection('problem')">Learn About the Crisis</button>
+        </div>
+        <div class="hero-visual">
+            <div class="water-animation"></div>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem-section">
+        <h2>The Global Water Crisis</h2>
+        <div class="problem-grid">
+            <div class="problem-card">
+                <div class="icon">🌍</div>
+                <h3>2 Billion People</h3>
+                <p>Lack access to safe drinking water</p>
+            </div>
+            <div class="problem-card">
+                <div class="icon">🚰</div>
+                <h3>4 Billion People</h3>
+                <p>Experience severe water scarcity at least one month per year</p>
+            </div>
+            <div class="problem-card">
+                <div class="icon">🏥</div>
+                <h3>3.6 Million Deaths</h3>
+                <p>Annually from water-related diseases</p>
+            </div>
+            <div class="problem-card">
+                <div class="icon">👧</div>
+                <h3>258 Million Children</h3>
+                <p>Are out of school due to water and sanitation issues</p>
+            </div>
+        </div>
+
+        <div class="water-availability">
+            <h3>Global Water Distribution</h3>
+            <div class="water-chart">
+                <div class="water-segment saltwater">
+                    <span>96.5%</span>
+                    <p>Saltwater</p>
+                </div>
+                <div class="water-segment freshwater">
+                    <span>2.5%</span>
+                    <p>Freshwater</p>
+                </div>
+                <div class="water-segment usable">
+                    <span>0.3%</span>
+                    <p>Accessible & Usable</p>
+                </div>
+            </div>
+            <p class="water-info">Only 0.3% of Earth's water is usable for human consumption</p>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact-section">
+        <h2>Real-World Impact</h2>
+        <div class="impact-grid">
+            <div class="impact-item">
+                <h3>Health Crisis</h3>
+                <p>Contaminated water causes diseases like cholera, typhoid, and dysentery. Children are the most vulnerable.</p>
+                <div class="impact-stat">842,000 deaths/year</div>
+            </div>
+            <div class="impact-item">
+                <h3>Gender Inequality</h3>
+                <p>Women and girls spend 200 million hours daily collecting water, missing education and work.</p>
+                <div class="impact-stat">200 Million hours/day</div>
+            </div>
+            <div class="impact-item">
+                <h3>Economic Loss</h3>
+                <p>Water scarcity costs economies $260 billion annually in productivity and healthcare.</p>
+                <div class="impact-stat">$260 Billion/year</div>
+            </div>
+            <div class="impact-item">
+                <h3>Climate Crisis</h3>
+                <p>Rising temperatures and changing rainfall patterns worsen water scarcity globally.</p>
+                <div class="impact-stat">50% increase by 2050</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions-section">
+        <h2>Solutions to the Water Crisis</h2>
+        
+        <div class="solution-tabs">
+            <button class="tab-button active" onclick="switchTab('technology')">Technology</button>
+            <button class="tab-button" onclick="switchTab('policy')">Policy</button>
+            <button class="tab-button" onclick="switchTab('community')">Community</button>
+            <button class="tab-button" onclick="switchTab('individual')">Individual</button>
+        </div>
+
+        <div class="solutions-grid">
+            <!-- Technology Solutions -->
+            <div id="technology" class="tab-content active">
+                <div class="solution-card">
+                    <div class="solution-icon">🔧</div>
+                    <h3>Water Purification Technology</h3>
+                    <p>Advanced filtration systems, UV treatment, and desalination to make water safe and accessible</p>
+                    <div class="impact">Impact: Can serve 10,000+ people per system</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">☀️</div>
+                    <h3>Solar-Powered Wells</h3>
+                    <p>Renewable energy solutions for water pumping in remote areas without electricity</p>
+                    <div class="impact">Impact: Zero operational costs, sustainable</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">💧</div>
+                    <h3>Rainwater Harvesting</h3>
+                    <p>Collecting and storing rainwater for use during dry seasons</p>
+                    <div class="impact">Impact: Reduces dependency on groundwater</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🤖</div>
+                    <h3>Smart Water Networks</h3>
+                    <p>IoT sensors and AI to detect leaks and optimize water distribution</p>
+                    <div class="impact">Impact: Reduces waste by 30-50%</div>
+                </div>
+            </div>
+
+            <!-- Policy Solutions -->
+            <div id="policy" class="tab-content">
+                <div class="solution-card">
+                    <div class="solution-icon">📋</div>
+                    <h3>Water Rights Legislation</h3>
+                    <p>Establishing legal frameworks to protect water access as a fundamental human right</p>
+                    <div class="impact">Impact: Ensures equitable distribution</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">♻️</div>
+                    <h3>Wastewater Treatment Standards</h3>
+                    <p>Regulations requiring proper treatment of wastewater before discharge</p>
+                    <div class="impact">Impact: Protects ecosystems and public health</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🌱</div>
+                    <h3>Water Conservation Policies</h3>
+                    <p>Government incentives and regulations promoting sustainable water use</p>
+                    <div class="impact">Impact: Reduces consumption by 15-30%</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🤝</div>
+                    <h3>International Water Treaties</h3>
+                    <p>Cross-border agreements for fair sharing of water resources</p>
+                    <div class="impact">Impact: Prevents water conflicts</div>
+                </div>
+            </div>
+
+            <!-- Community Solutions -->
+            <div id="community" class="tab-content">
+                <div class="solution-card">
+                    <div class="solution-icon">👥</div>
+                    <h3>Community Water Committees</h3>
+                    <p>Local groups managing water resources and ensuring maintenance</p>
+                    <div class="impact">Impact: 85% of systems maintained successfully</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">📚</div>
+                    <h3>Water Education Programs</h3>
+                    <p>Teaching communities about hygiene, conservation, and water management</p>
+                    <div class="impact">Impact: Reduces water-borne diseases by 50%</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🏗️</div>
+                    <h3>Infrastructure Development</h3>
+                    <p>Building wells, pipes, and treatment facilities with community involvement</p>
+                    <div class="impact">Impact: Provides access to 500,000+ people</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">👩‍🤝‍👨</div>
+                    <h3>Women Empowerment</h3>
+                    <p>Involving women in water management and decision-making</p>
+                    <div class="impact">Impact: Better resource allocation and outcomes</div>
+                </div>
+            </div>
+
+            <!-- Individual Solutions -->
+            <div id="individual" class="tab-content">
+                <div class="solution-card">
+                    <div class="solution-icon">💰</div>
+                    <h3>Support Water Projects</h3>
+                    <p>Donate to organizations building water infrastructure in developing nations</p>
+                    <div class="impact">Impact: $50 provides water for 1 person/year</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🚿</div>
+                    <h3>Reduce Personal Consumption</h3>
+                    <p>Take shorter showers, fix leaks, and use water-efficient appliances</p>
+                    <div class="impact">Impact: Save 50+ gallons per day</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🗣️</div>
+                    <h3>Raise Awareness</h3>
+                    <p>Share information about water crisis on social media and in communities</p>
+                    <div class="impact">Impact: Influences behavior and policy</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🎯</div>
+                    <h3>Make Sustainable Choices</h3>
+                    <p>Buy products from water-conscious companies and support sustainable agriculture</p>
+                    <div class="impact">Impact: Reduces industrial water waste</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Simulator -->
+    <section id="simulator" class="simulator-section">
+        <h2>Water Crisis Simulator</h2>
+        <p>Interact with this simulator to see how different factors affect water availability</p>
+        
+        <div class="simulator-container">
+            <div class="simulator-controls">
+                <div class="control-group">
+                    <label for="population">Population Growth: <span id="popValue">1x</span></label>
+                    <input type="range" id="population" min="1" max="3" step="0.1" value="1" oninput="updateSimulator()">
+                </div>
+                
+                <div class="control-group">
+                    <label for="pollution">Pollution Level: <span id="pollValue">Low</span></label>
+                    <input type="range" id="pollution" min="0" max="100" step="10" value="0" oninput="updateSimulator()">
+                </div>
+
+                <div class="control-group">
+                    <label for="technology">Technology Investment: <span id="techValue">0%</span></label>
+                    <input type="range" id="technology" min="0" max="100" step="10" value="0" oninput="updateSimulator()">
+                </div>
+
+                <div class="control-group">
+                    <label for="conservation">Conservation Efforts: <span id="consValue">0%</span></label>
+                    <input type="range" id="conservation" min="0" max="100" step="10" value="0" oninput="updateSimulator()">
+                </div>
+
+                <button class="reset-btn" onclick="resetSimulator()">Reset</button>
+            </div>
+
+            <div class="simulator-results">
+                <div class="result-card">
+                    <h3>Water Availability</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="availabilityBar"></div>
+                    </div>
+                    <p id="availabilityText">100%</p>
+                </div>
+
+                <div class="result-card">
+                    <h3>Population with Access</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="accessBar"></div>
+                    </div>
+                    <p id="accessText">100%</p>
+                </div>
+
+                <div class="result-card">
+                    <h3>Water Quality</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="qualityBar"></div>
+                    </div>
+                    <p id="qualityText">Excellent</p>
+                </div>
+
+                <div class="result-card">
+                    <h3>Future Outlook (2050)</h3>
+                    <p id="outlookText" class="outlook-text">Sustainable Future Possible</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="simulator-explanation">
+            <p><strong>How to use:</strong> Adjust the sliders to see how different factors impact water security. Invest in technology and conservation efforts to improve water availability and quality for future generations.</p>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <h2>Be Part of the Solution</h2>
+        <p>Join the global movement to achieve SDG 6</p>
+        <div class="cta-buttons">
+            <button class="btn-primary" onclick="alert('Thank you for your interest! Visit UN.org/sdgs for more information.')">Learn More</button>
+            <button class="btn-secondary" onclick="alert('Share this website to raise awareness about water crisis!')">Share This</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 SDG 6 Solutions Hub | Sustainable Development Goal 6: Clean Water and Sanitation</p>
+        <p>Sources: UN, WHO, World Bank</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
